@@ -1,0 +1,35 @@
+/* App global custom utility styles */
+.app-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main-content {
+  flex: 1;
+}
+
+/* Custom glowing badge */
+.badge-glow {
+  background: rgba(229, 9, 20, 0.2);
+  color: #ff4d56;
+  border: 1px solid rgba(229, 9, 20, 0.4);
+}
+
+/* Form input custom styling */
+.cinema-input {
+  background-color: rgba(15, 23, 42, 0.6) !important;
+  border: 1px solid rgba(255, 255, 255, 0.15) !important;
+  color: #f8fafc !important;
+  border-radius: 0.5rem;
+}
+
+.cinema-input:focus {
+  background-color: rgba(15, 23, 42, 0.8) !important;
+  border-color: #e50914 !important;
+  box-shadow: 0 0 0 0.25rem rgba(229, 9, 20, 0.25) !important;
+}
+
+.cinema-input::placeholder {
+  color: #94a3b8 !important;
+}

@@ -1,0 +1,240 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+:root {
+  --primary-glow: #e50914;
+  --primary-accent: #ff2a3b;
+  --bg-gradient-start: #0b0f19;
+  --bg-gradient-end: #141b2d;
+  --card-bg: rgba(22, 30, 49, 0.75);
+  --card-border: rgba(255, 255, 255, 0.08);
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+  font-family: var(--font-body);
+  background: radial-gradient(circle at top center, #1b263b 0%, #0b0f19 70%, #06080e 100%);
+  background-attachment: fixed;
+  color: #f1f5f9;
+  min-height: 100vh;
+  margin: 0;
+}
+
+h1, h2, h3, h4, h5, h6, .navbar-brand {
+  font-family: var(--font-heading);
+  letter-spacing: -0.02em;
+}
+
+/* Glassmorphism utility */
+.glass-card {
+  background: var(--card-bg);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid var(--card-border);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  border-radius: 1rem;
+}
+
+.glass-nav {
+  background: rgba(11, 15, 25, 0.85) !important;
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Custom Cinema Buttons */
+.btn-cinema {
+  background: linear-gradient(135deg, #e50914 0%, #b20710 100%);
+  color: #ffffff;
+  border: none;
+  font-weight: 600;
+  padding: 0.65rem 1.4rem;
+  border-radius: 0.6rem;
+  transition: all 0.25s ease-in-out;
+  box-shadow: 0 4px 15px rgba(229, 9, 20, 0.4);
+}
+
+.btn-cinema:hover {
+  background: linear-gradient(135deg, #ff1e27 0%, #d80b15 100%);
+  color: #ffffff;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(229, 9, 20, 0.6);
+}
+
+.btn-cinema-outline {
+  background: transparent;
+  color: #ffffff;
+  border: 1.5px solid rgba(255, 255, 255, 0.25);
+  font-weight: 600;
+  border-radius: 0.6rem;
+  transition: all 0.25s ease-in-out;
+}
+
+.btn-cinema-outline:hover {
+  background: rgba(255, 255, 255, 0.1);
+  border-color: #ffffff;
+  color: #ffffff;
+  transform: translateY(-2px);
+}
+
+/* Movie Poster Cards */
+.movie-card-poster {
+  transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  overflow: hidden;
+  border-radius: 1rem;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.movie-card-poster:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 16px 30px rgba(0, 0, 0, 0.6), 0 0 20px rgba(229, 9, 20, 0.2);
+  border-color: rgba(229, 9, 20, 0.5);
+}
+
+.movie-card-img {
+  height: 360px;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.movie-card-poster:hover .movie-card-img {
+  transform: scale(1.05);
+}
+
+/* Curved Screen Element */
+.cinema-screen {
+  height: 24px;
+  background: linear-gradient(to bottom, rgba(56, 189, 248, 0.8), rgba(56, 189, 248, 0.05));
+  border-radius: 50% 50% 0 0 / 100% 100% 0 0;
+  box-shadow: 0 -10px 25px rgba(56, 189, 248, 0.5);
+}
+
+/* Seats Grid */
+.seat-btn {
+  width: 44px;
+  height: 40px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 8px 8px 12px 12px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.seat-btn.available {
+  background-color: rgba(255, 255, 255, 0.08);
+  color: #e2e8f0;
+}
+
+.seat-btn.available:hover {
+  background-color: #38bdf8;
+  color: #0f172a;
+  border-color: #38bdf8;
+  transform: scale(1.1);
+}
+
+.seat-btn.selected {
+  background-color: #22c55e;
+  color: #ffffff;
+  border-color: #16a34a;
+  box-shadow: 0 0 12px rgba(34, 197, 94, 0.6);
+  transform: scale(1.08);
+}
+
+.seat-btn.booked {
+  background-color: rgba(148, 163, 184, 0.25);
+  color: #64748b;
+  border-color: transparent;
+  cursor: not-allowed;
+}
+
+.seat-btn.locked {
+  background-color: rgba(245, 158, 11, 0.22);
+  color: #fbbf24;
+  border-color: rgba(245, 158, 11, 0.55);
+  cursor: not-allowed;
+}
+
+.seat-btn.locked-me {
+  background-color: rgba(56, 189, 248, 0.25);
+  color: #38bdf8;
+  border-color: #38bdf8;
+}
+
+.seat-btn.maintenance,
+.seat-btn.blocked {
+  background-color: rgba(239, 68, 68, 0.16);
+  color: #f87171;
+  border-color: rgba(239, 68, 68, 0.35);
+  cursor: not-allowed;
+}
+
+.seat-btn.accessible {
+  border-color: rgba(56, 189, 248, 0.7);
+}
+
+.seat-cell-aisle {
+  width: 44px;
+  height: 40px;
+}
+
+.seat-cell-pillar {
+  width: 44px;
+  height: 40px;
+  border-radius: 6px;
+  background-color: rgba(100, 116, 139, 0.25);
+  border: 1px dashed rgba(148, 163, 184, 0.4);
+  color: #64748b;
+  font-size: 0.65rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.countdown-pill {
+  background: rgba(245, 158, 11, 0.18);
+  border: 1px solid rgba(245, 158, 11, 0.5);
+  color: #fbbf24;
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  font-variant-numeric: tabular-nums;
+  font-weight: 700;
+}
+
+.countdown-pill.urgent {
+  background: rgba(239, 68, 68, 0.2);
+  border-color: rgba(239, 68, 68, 0.6);
+  color: #f87171;
+}
+
+/* Ticket Summary Digital Stub */
+.ticket-stub {
+  background: linear-gradient(145deg, #1e293b, #0f172a);
+  border: 2px dashed rgba(255, 255, 255, 0.15);
+  border-radius: 1.25rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.ticket-stub::before, .ticket-stub::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  width: 24px;
+  height: 24px;
+  background-color: #0b0f19;
+  border-radius: 50%;
+  transform: translateY(-50%);
+}
+
+.ticket-stub::before {
+  left: -12px;
+}
+
+.ticket-stub::after {
+  right: -12px;
+}

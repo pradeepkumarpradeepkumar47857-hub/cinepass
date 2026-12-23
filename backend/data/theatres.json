@@ -1,0 +1,65 @@
+[
+  {
+    "_id": "th_pvr_001",
+    "name": "PVR Cinemas - Grand Galaxia",
+    "slug": "pvr",
+    "location": "Anna Nagar, Chennai",
+    "city": "Chennai",
+    "distance": "2.4 km away",
+    "amenities": [
+      "4K Dolby Atmos",
+      "Recliner Seats",
+      "Food Court",
+      "Valet Parking"
+    ],
+    "screenType": "IMAX 3D & 4K Laser",
+    "createdAt": "2026-11-01T16:48:52.327Z"
+  },
+  {
+    "_id": "th_inox_002",
+    "name": "INOX Multiplex - City Mall",
+    "slug": "inox",
+    "location": "Royapettah, Chennai",
+    "city": "Chennai",
+    "distance": "4.1 km away",
+    "amenities": [
+      "Dolby 7.1",
+      "Laser Projection",
+      "Gourmet Snacks",
+      "VIP Lounge"
+    ],
+    "screenType": "LUXE Screen",
+    "createdAt": "2026-11-01T16:48:52.327Z"
+  },
+  {
+    "_id": "th_ags_003",
+    "name": "AGS Cinemas - IT Corridor",
+    "slug": "ags",
+    "location": "OMR, Navalur, Chennai",
+    "city": "Chennai",
+    "distance": "6.8 km away",
+    "amenities": [
+      "4K Projection",
+      "Gourmet Snack Bar",
+      "Spacious Seats"
+    ],
+    "screenType": "Dolby Atmos",
+    "createdAt": "2026-11-01T16:48:52.327Z"
+  },
+  {
+    "_id": "th_luxe_004",
+    "name": "Luxe Cinemas - Velocity Mall",
+    "slug": "luxe",
+    "location": "Velachery, Chennai",
+    "city": "Chennai",
+    "distance": "8.2 km away",
+    "amenities": [
+      "RGB Laser",
+      "IMAX Screen",
+      "VIP Lounge",
+      "Cafe"
+    ],
+    "screenType": "IMAX Experience",
+    "createdAt": "2026-11-01T16:48:52.327Z"
+  }
+]

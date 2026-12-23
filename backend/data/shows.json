@@ -1,0 +1,4322 @@
+[
+  {
+    "_id": "shw_1",
+    "movie": "mov_leo_001",
+    "theatre": "th_pvr_001",
+    "showDate": "Today",
+    "showTime": "10:00 AM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_2",
+    "movie": "mov_leo_001",
+    "theatre": "th_pvr_001",
+    "showDate": "Today",
+    "showTime": "02:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_3",
+    "movie": "mov_leo_001",
+    "theatre": "th_pvr_001",
+    "showDate": "Today",
+    "showTime": "06:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_4",
+    "movie": "mov_leo_001",
+    "theatre": "th_pvr_001",
+    "showDate": "Today",
+    "showTime": "10:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_5",
+    "movie": "mov_leo_001",
+    "theatre": "th_pvr_001",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 AM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_6",
+    "movie": "mov_leo_001",
+    "theatre": "th_pvr_001",
+    "showDate": "Tomorrow",
+    "showTime": "02:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_7",
+    "movie": "mov_leo_001",
+    "theatre": "th_pvr_001",
+    "showDate": "Tomorrow",
+    "showTime": "06:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_8",
+    "movie": "mov_leo_001",
+    "theatre": "th_pvr_001",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_9",
+    "movie": "mov_leo_001",
+    "theatre": "th_pvr_001",
+    "showDate": "Sunday",
+    "showTime": "10:00 AM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_10",
+    "movie": "mov_leo_001",
+    "theatre": "th_pvr_001",
+    "showDate": "Sunday",
+    "showTime": "02:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_11",
+    "movie": "mov_leo_001",
+    "theatre": "th_pvr_001",
+    "showDate": "Sunday",
+    "showTime": "06:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_12",
+    "movie": "mov_leo_001",
+    "theatre": "th_pvr_001",
+    "showDate": "Sunday",
+    "showTime": "10:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_13",
+    "movie": "mov_leo_001",
+    "theatre": "th_inox_002",
+    "showDate": "Today",
+    "showTime": "10:00 AM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_14",
+    "movie": "mov_leo_001",
+    "theatre": "th_inox_002",
+    "showDate": "Today",
+    "showTime": "02:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_15",
+    "movie": "mov_leo_001",
+    "theatre": "th_inox_002",
+    "showDate": "Today",
+    "showTime": "06:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_16",
+    "movie": "mov_leo_001",
+    "theatre": "th_inox_002",
+    "showDate": "Today",
+    "showTime": "10:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_17",
+    "movie": "mov_leo_001",
+    "theatre": "th_inox_002",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 AM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_18",
+    "movie": "mov_leo_001",
+    "theatre": "th_inox_002",
+    "showDate": "Tomorrow",
+    "showTime": "02:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_19",
+    "movie": "mov_leo_001",
+    "theatre": "th_inox_002",
+    "showDate": "Tomorrow",
+    "showTime": "06:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_20",
+    "movie": "mov_leo_001",
+    "theatre": "th_inox_002",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_21",
+    "movie": "mov_leo_001",
+    "theatre": "th_inox_002",
+    "showDate": "Sunday",
+    "showTime": "10:00 AM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_22",
+    "movie": "mov_leo_001",
+    "theatre": "th_inox_002",
+    "showDate": "Sunday",
+    "showTime": "02:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_23",
+    "movie": "mov_leo_001",
+    "theatre": "th_inox_002",
+    "showDate": "Sunday",
+    "showTime": "06:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_24",
+    "movie": "mov_leo_001",
+    "theatre": "th_inox_002",
+    "showDate": "Sunday",
+    "showTime": "10:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_25",
+    "movie": "mov_leo_001",
+    "theatre": "th_ags_003",
+    "showDate": "Today",
+    "showTime": "10:00 AM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_26",
+    "movie": "mov_leo_001",
+    "theatre": "th_ags_003",
+    "showDate": "Today",
+    "showTime": "02:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.329Z"
+  },
+  {
+    "_id": "shw_27",
+    "movie": "mov_leo_001",
+    "theatre": "th_ags_003",
+    "showDate": "Today",
+    "showTime": "06:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_28",
+    "movie": "mov_leo_001",
+    "theatre": "th_ags_003",
+    "showDate": "Today",
+    "showTime": "10:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_29",
+    "movie": "mov_leo_001",
+    "theatre": "th_ags_003",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 AM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_30",
+    "movie": "mov_leo_001",
+    "theatre": "th_ags_003",
+    "showDate": "Tomorrow",
+    "showTime": "02:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_31",
+    "movie": "mov_leo_001",
+    "theatre": "th_ags_003",
+    "showDate": "Tomorrow",
+    "showTime": "06:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_32",
+    "movie": "mov_leo_001",
+    "theatre": "th_ags_003",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_33",
+    "movie": "mov_leo_001",
+    "theatre": "th_ags_003",
+    "showDate": "Sunday",
+    "showTime": "10:00 AM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_34",
+    "movie": "mov_leo_001",
+    "theatre": "th_ags_003",
+    "showDate": "Sunday",
+    "showTime": "02:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_35",
+    "movie": "mov_leo_001",
+    "theatre": "th_ags_003",
+    "showDate": "Sunday",
+    "showTime": "06:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_36",
+    "movie": "mov_leo_001",
+    "theatre": "th_ags_003",
+    "showDate": "Sunday",
+    "showTime": "10:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_37",
+    "movie": "mov_leo_001",
+    "theatre": "th_luxe_004",
+    "showDate": "Today",
+    "showTime": "10:00 AM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_38",
+    "movie": "mov_leo_001",
+    "theatre": "th_luxe_004",
+    "showDate": "Today",
+    "showTime": "02:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_39",
+    "movie": "mov_leo_001",
+    "theatre": "th_luxe_004",
+    "showDate": "Today",
+    "showTime": "06:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_40",
+    "movie": "mov_leo_001",
+    "theatre": "th_luxe_004",
+    "showDate": "Today",
+    "showTime": "10:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_41",
+    "movie": "mov_leo_001",
+    "theatre": "th_luxe_004",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 AM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_42",
+    "movie": "mov_leo_001",
+    "theatre": "th_luxe_004",
+    "showDate": "Tomorrow",
+    "showTime": "02:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_43",
+    "movie": "mov_leo_001",
+    "theatre": "th_luxe_004",
+    "showDate": "Tomorrow",
+    "showTime": "06:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_44",
+    "movie": "mov_leo_001",
+    "theatre": "th_luxe_004",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_45",
+    "movie": "mov_leo_001",
+    "theatre": "th_luxe_004",
+    "showDate": "Sunday",
+    "showTime": "10:00 AM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_46",
+    "movie": "mov_leo_001",
+    "theatre": "th_luxe_004",
+    "showDate": "Sunday",
+    "showTime": "02:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_47",
+    "movie": "mov_leo_001",
+    "theatre": "th_luxe_004",
+    "showDate": "Sunday",
+    "showTime": "06:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_48",
+    "movie": "mov_leo_001",
+    "theatre": "th_luxe_004",
+    "showDate": "Sunday",
+    "showTime": "10:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_49",
+    "movie": "mov_vikram_002",
+    "theatre": "th_pvr_001",
+    "showDate": "Today",
+    "showTime": "10:00 AM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_50",
+    "movie": "mov_vikram_002",
+    "theatre": "th_pvr_001",
+    "showDate": "Today",
+    "showTime": "02:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_51",
+    "movie": "mov_vikram_002",
+    "theatre": "th_pvr_001",
+    "showDate": "Today",
+    "showTime": "06:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_52",
+    "movie": "mov_vikram_002",
+    "theatre": "th_pvr_001",
+    "showDate": "Today",
+    "showTime": "10:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_53",
+    "movie": "mov_vikram_002",
+    "theatre": "th_pvr_001",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 AM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_54",
+    "movie": "mov_vikram_002",
+    "theatre": "th_pvr_001",
+    "showDate": "Tomorrow",
+    "showTime": "02:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_55",
+    "movie": "mov_vikram_002",
+    "theatre": "th_pvr_001",
+    "showDate": "Tomorrow",
+    "showTime": "06:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_56",
+    "movie": "mov_vikram_002",
+    "theatre": "th_pvr_001",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_57",
+    "movie": "mov_vikram_002",
+    "theatre": "th_pvr_001",
+    "showDate": "Sunday",
+    "showTime": "10:00 AM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_58",
+    "movie": "mov_vikram_002",
+    "theatre": "th_pvr_001",
+    "showDate": "Sunday",
+    "showTime": "02:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_59",
+    "movie": "mov_vikram_002",
+    "theatre": "th_pvr_001",
+    "showDate": "Sunday",
+    "showTime": "06:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_60",
+    "movie": "mov_vikram_002",
+    "theatre": "th_pvr_001",
+    "showDate": "Sunday",
+    "showTime": "10:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_61",
+    "movie": "mov_vikram_002",
+    "theatre": "th_inox_002",
+    "showDate": "Today",
+    "showTime": "10:00 AM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_62",
+    "movie": "mov_vikram_002",
+    "theatre": "th_inox_002",
+    "showDate": "Today",
+    "showTime": "02:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_63",
+    "movie": "mov_vikram_002",
+    "theatre": "th_inox_002",
+    "showDate": "Today",
+    "showTime": "06:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_64",
+    "movie": "mov_vikram_002",
+    "theatre": "th_inox_002",
+    "showDate": "Today",
+    "showTime": "10:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_65",
+    "movie": "mov_vikram_002",
+    "theatre": "th_inox_002",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 AM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_66",
+    "movie": "mov_vikram_002",
+    "theatre": "th_inox_002",
+    "showDate": "Tomorrow",
+    "showTime": "02:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_67",
+    "movie": "mov_vikram_002",
+    "theatre": "th_inox_002",
+    "showDate": "Tomorrow",
+    "showTime": "06:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_68",
+    "movie": "mov_vikram_002",
+    "theatre": "th_inox_002",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_69",
+    "movie": "mov_vikram_002",
+    "theatre": "th_inox_002",
+    "showDate": "Sunday",
+    "showTime": "10:00 AM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_70",
+    "movie": "mov_vikram_002",
+    "theatre": "th_inox_002",
+    "showDate": "Sunday",
+    "showTime": "02:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_71",
+    "movie": "mov_vikram_002",
+    "theatre": "th_inox_002",
+    "showDate": "Sunday",
+    "showTime": "06:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_72",
+    "movie": "mov_vikram_002",
+    "theatre": "th_inox_002",
+    "showDate": "Sunday",
+    "showTime": "10:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_73",
+    "movie": "mov_vikram_002",
+    "theatre": "th_ags_003",
+    "showDate": "Today",
+    "showTime": "10:00 AM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_74",
+    "movie": "mov_vikram_002",
+    "theatre": "th_ags_003",
+    "showDate": "Today",
+    "showTime": "02:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_75",
+    "movie": "mov_vikram_002",
+    "theatre": "th_ags_003",
+    "showDate": "Today",
+    "showTime": "06:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_76",
+    "movie": "mov_vikram_002",
+    "theatre": "th_ags_003",
+    "showDate": "Today",
+    "showTime": "10:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_77",
+    "movie": "mov_vikram_002",
+    "theatre": "th_ags_003",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 AM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_78",
+    "movie": "mov_vikram_002",
+    "theatre": "th_ags_003",
+    "showDate": "Tomorrow",
+    "showTime": "02:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_79",
+    "movie": "mov_vikram_002",
+    "theatre": "th_ags_003",
+    "showDate": "Tomorrow",
+    "showTime": "06:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_80",
+    "movie": "mov_vikram_002",
+    "theatre": "th_ags_003",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_81",
+    "movie": "mov_vikram_002",
+    "theatre": "th_ags_003",
+    "showDate": "Sunday",
+    "showTime": "10:00 AM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_82",
+    "movie": "mov_vikram_002",
+    "theatre": "th_ags_003",
+    "showDate": "Sunday",
+    "showTime": "02:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_83",
+    "movie": "mov_vikram_002",
+    "theatre": "th_ags_003",
+    "showDate": "Sunday",
+    "showTime": "06:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_84",
+    "movie": "mov_vikram_002",
+    "theatre": "th_ags_003",
+    "showDate": "Sunday",
+    "showTime": "10:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_85",
+    "movie": "mov_vikram_002",
+    "theatre": "th_luxe_004",
+    "showDate": "Today",
+    "showTime": "10:00 AM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_86",
+    "movie": "mov_vikram_002",
+    "theatre": "th_luxe_004",
+    "showDate": "Today",
+    "showTime": "02:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_87",
+    "movie": "mov_vikram_002",
+    "theatre": "th_luxe_004",
+    "showDate": "Today",
+    "showTime": "06:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_88",
+    "movie": "mov_vikram_002",
+    "theatre": "th_luxe_004",
+    "showDate": "Today",
+    "showTime": "10:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_89",
+    "movie": "mov_vikram_002",
+    "theatre": "th_luxe_004",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 AM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_90",
+    "movie": "mov_vikram_002",
+    "theatre": "th_luxe_004",
+    "showDate": "Tomorrow",
+    "showTime": "02:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_91",
+    "movie": "mov_vikram_002",
+    "theatre": "th_luxe_004",
+    "showDate": "Tomorrow",
+    "showTime": "06:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_92",
+    "movie": "mov_vikram_002",
+    "theatre": "th_luxe_004",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_93",
+    "movie": "mov_vikram_002",
+    "theatre": "th_luxe_004",
+    "showDate": "Sunday",
+    "showTime": "10:00 AM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_94",
+    "movie": "mov_vikram_002",
+    "theatre": "th_luxe_004",
+    "showDate": "Sunday",
+    "showTime": "02:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_95",
+    "movie": "mov_vikram_002",
+    "theatre": "th_luxe_004",
+    "showDate": "Sunday",
+    "showTime": "06:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_96",
+    "movie": "mov_vikram_002",
+    "theatre": "th_luxe_004",
+    "showDate": "Sunday",
+    "showTime": "10:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_97",
+    "movie": "mov_jailer_003",
+    "theatre": "th_pvr_001",
+    "showDate": "Today",
+    "showTime": "10:00 AM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_98",
+    "movie": "mov_jailer_003",
+    "theatre": "th_pvr_001",
+    "showDate": "Today",
+    "showTime": "02:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_99",
+    "movie": "mov_jailer_003",
+    "theatre": "th_pvr_001",
+    "showDate": "Today",
+    "showTime": "06:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_100",
+    "movie": "mov_jailer_003",
+    "theatre": "th_pvr_001",
+    "showDate": "Today",
+    "showTime": "10:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_101",
+    "movie": "mov_jailer_003",
+    "theatre": "th_pvr_001",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 AM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_102",
+    "movie": "mov_jailer_003",
+    "theatre": "th_pvr_001",
+    "showDate": "Tomorrow",
+    "showTime": "02:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_103",
+    "movie": "mov_jailer_003",
+    "theatre": "th_pvr_001",
+    "showDate": "Tomorrow",
+    "showTime": "06:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_104",
+    "movie": "mov_jailer_003",
+    "theatre": "th_pvr_001",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_105",
+    "movie": "mov_jailer_003",
+    "theatre": "th_pvr_001",
+    "showDate": "Sunday",
+    "showTime": "10:00 AM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_106",
+    "movie": "mov_jailer_003",
+    "theatre": "th_pvr_001",
+    "showDate": "Sunday",
+    "showTime": "02:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_107",
+    "movie": "mov_jailer_003",
+    "theatre": "th_pvr_001",
+    "showDate": "Sunday",
+    "showTime": "06:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_108",
+    "movie": "mov_jailer_003",
+    "theatre": "th_pvr_001",
+    "showDate": "Sunday",
+    "showTime": "10:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_109",
+    "movie": "mov_jailer_003",
+    "theatre": "th_inox_002",
+    "showDate": "Today",
+    "showTime": "10:00 AM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_110",
+    "movie": "mov_jailer_003",
+    "theatre": "th_inox_002",
+    "showDate": "Today",
+    "showTime": "02:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_111",
+    "movie": "mov_jailer_003",
+    "theatre": "th_inox_002",
+    "showDate": "Today",
+    "showTime": "06:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_112",
+    "movie": "mov_jailer_003",
+    "theatre": "th_inox_002",
+    "showDate": "Today",
+    "showTime": "10:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_113",
+    "movie": "mov_jailer_003",
+    "theatre": "th_inox_002",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 AM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_114",
+    "movie": "mov_jailer_003",
+    "theatre": "th_inox_002",
+    "showDate": "Tomorrow",
+    "showTime": "02:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_115",
+    "movie": "mov_jailer_003",
+    "theatre": "th_inox_002",
+    "showDate": "Tomorrow",
+    "showTime": "06:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_116",
+    "movie": "mov_jailer_003",
+    "theatre": "th_inox_002",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_117",
+    "movie": "mov_jailer_003",
+    "theatre": "th_inox_002",
+    "showDate": "Sunday",
+    "showTime": "10:00 AM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_118",
+    "movie": "mov_jailer_003",
+    "theatre": "th_inox_002",
+    "showDate": "Sunday",
+    "showTime": "02:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_119",
+    "movie": "mov_jailer_003",
+    "theatre": "th_inox_002",
+    "showDate": "Sunday",
+    "showTime": "06:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_120",
+    "movie": "mov_jailer_003",
+    "theatre": "th_inox_002",
+    "showDate": "Sunday",
+    "showTime": "10:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_121",
+    "movie": "mov_jailer_003",
+    "theatre": "th_ags_003",
+    "showDate": "Today",
+    "showTime": "10:00 AM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_122",
+    "movie": "mov_jailer_003",
+    "theatre": "th_ags_003",
+    "showDate": "Today",
+    "showTime": "02:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_123",
+    "movie": "mov_jailer_003",
+    "theatre": "th_ags_003",
+    "showDate": "Today",
+    "showTime": "06:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_124",
+    "movie": "mov_jailer_003",
+    "theatre": "th_ags_003",
+    "showDate": "Today",
+    "showTime": "10:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_125",
+    "movie": "mov_jailer_003",
+    "theatre": "th_ags_003",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 AM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_126",
+    "movie": "mov_jailer_003",
+    "theatre": "th_ags_003",
+    "showDate": "Tomorrow",
+    "showTime": "02:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_127",
+    "movie": "mov_jailer_003",
+    "theatre": "th_ags_003",
+    "showDate": "Tomorrow",
+    "showTime": "06:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_128",
+    "movie": "mov_jailer_003",
+    "theatre": "th_ags_003",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_129",
+    "movie": "mov_jailer_003",
+    "theatre": "th_ags_003",
+    "showDate": "Sunday",
+    "showTime": "10:00 AM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_130",
+    "movie": "mov_jailer_003",
+    "theatre": "th_ags_003",
+    "showDate": "Sunday",
+    "showTime": "02:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_131",
+    "movie": "mov_jailer_003",
+    "theatre": "th_ags_003",
+    "showDate": "Sunday",
+    "showTime": "06:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_132",
+    "movie": "mov_jailer_003",
+    "theatre": "th_ags_003",
+    "showDate": "Sunday",
+    "showTime": "10:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_133",
+    "movie": "mov_jailer_003",
+    "theatre": "th_luxe_004",
+    "showDate": "Today",
+    "showTime": "10:00 AM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_134",
+    "movie": "mov_jailer_003",
+    "theatre": "th_luxe_004",
+    "showDate": "Today",
+    "showTime": "02:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_135",
+    "movie": "mov_jailer_003",
+    "theatre": "th_luxe_004",
+    "showDate": "Today",
+    "showTime": "06:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_136",
+    "movie": "mov_jailer_003",
+    "theatre": "th_luxe_004",
+    "showDate": "Today",
+    "showTime": "10:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_137",
+    "movie": "mov_jailer_003",
+    "theatre": "th_luxe_004",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 AM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_138",
+    "movie": "mov_jailer_003",
+    "theatre": "th_luxe_004",
+    "showDate": "Tomorrow",
+    "showTime": "02:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_139",
+    "movie": "mov_jailer_003",
+    "theatre": "th_luxe_004",
+    "showDate": "Tomorrow",
+    "showTime": "06:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_140",
+    "movie": "mov_jailer_003",
+    "theatre": "th_luxe_004",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_141",
+    "movie": "mov_jailer_003",
+    "theatre": "th_luxe_004",
+    "showDate": "Sunday",
+    "showTime": "10:00 AM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_142",
+    "movie": "mov_jailer_003",
+    "theatre": "th_luxe_004",
+    "showDate": "Sunday",
+    "showTime": "02:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_143",
+    "movie": "mov_jailer_003",
+    "theatre": "th_luxe_004",
+    "showDate": "Sunday",
+    "showTime": "06:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_144",
+    "movie": "mov_jailer_003",
+    "theatre": "th_luxe_004",
+    "showDate": "Sunday",
+    "showTime": "10:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_145",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_pvr_001",
+    "showDate": "Today",
+    "showTime": "10:00 AM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_146",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_pvr_001",
+    "showDate": "Today",
+    "showTime": "02:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_147",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_pvr_001",
+    "showDate": "Today",
+    "showTime": "06:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_148",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_pvr_001",
+    "showDate": "Today",
+    "showTime": "10:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.330Z"
+  },
+  {
+    "_id": "shw_149",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_pvr_001",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 AM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_150",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_pvr_001",
+    "showDate": "Tomorrow",
+    "showTime": "02:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_151",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_pvr_001",
+    "showDate": "Tomorrow",
+    "showTime": "06:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_152",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_pvr_001",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_153",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_pvr_001",
+    "showDate": "Sunday",
+    "showTime": "10:00 AM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_154",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_pvr_001",
+    "showDate": "Sunday",
+    "showTime": "02:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_155",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_pvr_001",
+    "showDate": "Sunday",
+    "showTime": "06:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_156",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_pvr_001",
+    "showDate": "Sunday",
+    "showTime": "10:00 PM",
+    "screenName": "PVR Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_157",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_inox_002",
+    "showDate": "Today",
+    "showTime": "10:00 AM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_158",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_inox_002",
+    "showDate": "Today",
+    "showTime": "02:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_159",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_inox_002",
+    "showDate": "Today",
+    "showTime": "06:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_160",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_inox_002",
+    "showDate": "Today",
+    "showTime": "10:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_161",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_inox_002",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 AM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_162",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_inox_002",
+    "showDate": "Tomorrow",
+    "showTime": "02:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_163",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_inox_002",
+    "showDate": "Tomorrow",
+    "showTime": "06:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_164",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_inox_002",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_165",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_inox_002",
+    "showDate": "Sunday",
+    "showTime": "10:00 AM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_166",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_inox_002",
+    "showDate": "Sunday",
+    "showTime": "02:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_167",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_inox_002",
+    "showDate": "Sunday",
+    "showTime": "06:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_168",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_inox_002",
+    "showDate": "Sunday",
+    "showTime": "10:00 PM",
+    "screenName": "INOX Multiplex Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_169",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_ags_003",
+    "showDate": "Today",
+    "showTime": "10:00 AM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_170",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_ags_003",
+    "showDate": "Today",
+    "showTime": "02:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_171",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_ags_003",
+    "showDate": "Today",
+    "showTime": "06:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_172",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_ags_003",
+    "showDate": "Today",
+    "showTime": "10:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_173",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_ags_003",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 AM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_174",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_ags_003",
+    "showDate": "Tomorrow",
+    "showTime": "02:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_175",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_ags_003",
+    "showDate": "Tomorrow",
+    "showTime": "06:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_176",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_ags_003",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_177",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_ags_003",
+    "showDate": "Sunday",
+    "showTime": "10:00 AM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_178",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_ags_003",
+    "showDate": "Sunday",
+    "showTime": "02:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_179",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_ags_003",
+    "showDate": "Sunday",
+    "showTime": "06:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_180",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_ags_003",
+    "showDate": "Sunday",
+    "showTime": "10:00 PM",
+    "screenName": "AGS Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_181",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_luxe_004",
+    "showDate": "Today",
+    "showTime": "10:00 AM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_182",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_luxe_004",
+    "showDate": "Today",
+    "showTime": "02:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_183",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_luxe_004",
+    "showDate": "Today",
+    "showTime": "06:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_184",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_luxe_004",
+    "showDate": "Today",
+    "showTime": "10:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_185",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_luxe_004",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 AM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_186",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_luxe_004",
+    "showDate": "Tomorrow",
+    "showTime": "02:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_187",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_luxe_004",
+    "showDate": "Tomorrow",
+    "showTime": "06:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_188",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_luxe_004",
+    "showDate": "Tomorrow",
+    "showTime": "10:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_189",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_luxe_004",
+    "showDate": "Sunday",
+    "showTime": "10:00 AM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Dolby",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_190",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_luxe_004",
+    "showDate": "Sunday",
+    "showTime": "02:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "IMAX 3D",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_191",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_luxe_004",
+    "showDate": "Sunday",
+    "showTime": "06:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "4K Laser",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A3",
+      "A4",
+      "B5",
+      "C2",
+      "D7"
+    ],
+    "totalSeats": 40,
+    "status": "Fast Filling",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  },
+  {
+    "_id": "shw_192",
+    "movie": "mov_karuppu_004",
+    "theatre": "th_luxe_004",
+    "showDate": "Sunday",
+    "showTime": "10:00 PM",
+    "screenName": "Luxe Cinemas Screen 1",
+    "screenType": "Dolby Atmos",
+    "pricing": {
+      "regular": 180,
+      "premium": 220,
+      "recliner": 350
+    },
+    "bookedSeats": [
+      "A1",
+      "B2"
+    ],
+    "totalSeats": 40,
+    "status": "Available",
+    "createdAt": "2026-11-01T16:48:52.331Z"
+  }
+]

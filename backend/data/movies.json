@@ -1,0 +1,196 @@
+[
+  {
+    "_id": "mov_leo_001",
+    "title": "Leo",
+    "slug": "leo",
+    "image": "/assets/leo.jpg",
+    "backdrop": "/assets/hero.jpg",
+    "tagline": "Bloody Sweet",
+    "rating": "8.5 / 10",
+    "genre": "Action Thriller",
+    "language": "Tamil",
+    "duration": "2h 44m",
+    "price": 180,
+    "description": "Parthiban is a mild-mannered cafe owner in Himachal Pradesh who gets entangled in a dangerous underworld conflict. As ruthless gangsters track him down, secrets about his past emerge in this action-packed thriller directed by Lokesh Kanagaraj.",
+    "cast": [
+      {
+        "name": "Thalapathy Vijay",
+        "role": "Parthiban / Leo Das"
+      },
+      {
+        "name": "Trisha Krishnan",
+        "role": "Sathya"
+      },
+      {
+        "name": "Sanjay Dutt",
+        "role": "Antony Das"
+      },
+      {
+        "name": "Arjun Sarja",
+        "role": "Harold Das"
+      }
+    ],
+    "status": "now_showing",
+    "releaseDate": "Now Showing",
+    "isTrending": true,
+    "createdAt": "2026-11-01T16:48:52.325Z"
+  },
+  {
+    "_id": "mov_vikram_002",
+    "title": "Vikram",
+    "slug": "vikram",
+    "image": "/assets/vikram.jpg",
+    "backdrop": "/assets/hero.jpg",
+    "tagline": "Hitlist Begins",
+    "rating": "9.0 / 10",
+    "genre": "Action Crime",
+    "language": "Tamil",
+    "duration": "2h 53m",
+    "price": 180,
+    "description": "A high-octane action thriller following a special black-ops squad led by Amar investigating a series of masked vigilante murders linked to a deadly drug syndicate controlled by Rolex and Sandhanam.",
+    "cast": [
+      {
+        "name": "Kamal Haasan",
+        "role": "Agent Vikram"
+      },
+      {
+        "name": "Vijay Sethupathi",
+        "role": "Santhanam"
+      },
+      {
+        "name": "Fahadh Faasil",
+        "role": "Amar"
+      },
+      {
+        "name": "Suriya",
+        "role": "Rolex"
+      }
+    ],
+    "status": "now_showing",
+    "releaseDate": "Now Showing",
+    "isTrending": true,
+    "createdAt": "2026-11-01T16:48:52.325Z"
+  },
+  {
+    "_id": "mov_jailer_003",
+    "title": "Jailer",
+    "slug": "jailer",
+    "image": "/assets/jailer.jpg",
+    "backdrop": "/assets/hero.jpg",
+    "tagline": "Hukum - Tiger Ka Hukum",
+    "rating": "8.8 / 10",
+    "genre": "Action Comedy",
+    "language": "Tamil",
+    "duration": "2h 48m",
+    "price": 180,
+    "description": "Muthuvel Pandian is a retired jailer living a quiet domestic life. When his police officer son vanishes while investigating an idol smuggling ring, Tiger Muthuvel Pandian steps back into action.",
+    "cast": [
+      {
+        "name": "Rajinikanth",
+        "role": "Muthuvel Pandian (Tiger)"
+      },
+      {
+        "name": "Vinayakan",
+        "role": "Varman"
+      },
+      {
+        "name": "Mohanlal",
+        "role": "Mathew"
+      },
+      {
+        "name": "Shiva Rajkumar",
+        "role": "Narasimha"
+      }
+    ],
+    "status": "now_showing",
+    "releaseDate": "Now Showing",
+    "isTrending": true,
+    "createdAt": "2026-11-01T16:48:52.325Z"
+  },
+  {
+    "_id": "mov_karuppu_004",
+    "title": "Karuppu",
+    "slug": "karuppu",
+    "image": "/assets/karuppu.jpg",
+    "backdrop": "/assets/hero.jpg",
+    "tagline": "The Legend of Justice",
+    "rating": "8.4 / 10",
+    "genre": "Drama Thriller",
+    "language": "Tamil",
+    "duration": "2h 30m",
+    "price": 180,
+    "description": "A gripping narrative exploring rural justice, courage, and resilience against corrupt local forces in deep Tamil Nadu.",
+    "cast": [
+      {
+        "name": "Suriya",
+        "role": "Karuppu"
+      },
+      {
+        "name": "Pooja Hegde",
+        "role": "Madhavi"
+      },
+      {
+        "name": "Prakash Raj",
+        "role": "Periyavar"
+      }
+    ],
+    "status": "now_showing",
+    "releaseDate": "Now Showing",
+    "isTrending": true,
+    "createdAt": "2026-11-01T16:48:52.325Z"
+  },
+  {
+    "_id": "mov_jana_005",
+    "title": "Jananayagan",
+    "slug": "jananayagan",
+    "image": "/assets/jananayagan.jpg",
+    "backdrop": "/assets/hero.jpg",
+    "tagline": "Voice of the People",
+    "rating": "Upcoming",
+    "genre": "Political Drama",
+    "language": "Tamil",
+    "duration": "2h 35m",
+    "price": 200,
+    "description": "An intense political drama showcasing the rise of an honest grassroot leader against powerful dynastic rule.",
+    "status": "coming_soon",
+    "releaseDate": "Dec 2026",
+    "isTrending": false,
+    "createdAt": "2026-11-01T16:48:52.325Z"
+  },
+  {
+    "_id": "mov_dc_006",
+    "title": "DC Universe",
+    "slug": "dc",
+    "image": "/assets/dc.jpg",
+    "backdrop": "/assets/hero.jpg",
+    "tagline": "Gods and Monsters",
+    "rating": "Upcoming",
+    "genre": "Superhero Action",
+    "language": "English / Tamil",
+    "duration": "2h 40m",
+    "price": 250,
+    "description": "A brand-new cinematic chapter introducing iconic superheroes battling cosmic threats across parallel dimensions.",
+    "status": "coming_soon",
+    "releaseDate": "Oct 2026",
+    "isTrending": false,
+    "createdAt": "2026-11-01T16:48:52.325Z"
+  },
+  {
+    "_id": "mov_benz_007",
+    "title": "BENZ",
+    "slug": "benz",
+    "image": "/assets/benz.jpg",
+    "backdrop": "/assets/hero.jpg",
+    "tagline": "Full Speed Ahead",
+    "rating": "Upcoming",
+    "genre": "Action Thriller",
+    "language": "Tamil",
+    "duration": "2h 20m",
+    "price": 200,
+    "description": "A stylish high-octane heist thriller involving modified luxury supercars, undercover agents, and revenge.",
+    "status": "coming_soon",
+    "releaseDate": "Nov 2026",
+    "isTrending": false,
+    "createdAt": "2026-11-01T16:48:52.325Z"
+  }
+]
