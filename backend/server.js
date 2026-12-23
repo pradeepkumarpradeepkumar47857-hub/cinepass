@@ -21,28 +21,50 @@ dotenv.config();
 const app = express();
 
 // Middleware
-const allowedOrigins = (process.env.CLIENT_URL || "")
+const normalizeOrigin = (value = "") =>
+  String(value).trim().replace(/\/+$/, "").toLowerCase();
+
+const DEFAULT_PRODUCTION_ORIGINS = [
+  "https://cinepass-delta.vercel.app",
+  "http://localhost:5173",
+  "http://127.0.0.1:5173",
+  "http://localhost:4173",
+  "http://127.0.0.1:4173",
+];
+
+const configuredOrigins = (process.env.CLIENT_URL || "")
   .split(",")
-  .map((o) => o.trim())
+  .map(normalizeOrigin)
   .filter(Boolean);
 
-app.use(
-  cors({
-    origin: (origin, callback) => {
-      // Allow mobile apps / curl (no origin) and all origins in non-production
-      if (!origin || process.env.NODE_ENV !== "production") {
-        return callback(null, true);
-      }
-      if (allowedOrigins.length === 0 || allowedOrigins.includes(origin)) {
-        return callback(null, true);
-      }
-      return callback(new Error("CORS origin not allowed by CinePass server"));
-    },
-    credentials: true,
-    methods: ["GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"],
-    allowedHeaders: ["Content-Type", "Authorization"],
-  })
-);
+const allowedOrigins = new Set([
+  ...DEFAULT_PRODUCTION_ORIGINS.map(normalizeOrigin),
+  ...configuredOrigins,
+]);
+
+const corsOptions = {
+  origin: (origin, callback) => {
+    // Allow mobile apps / curl (no origin) and all origins in non-production
+    if (!origin || process.env.NODE_ENV !== "production") {
+      return callback(null, true);
+    }
+    const normalized = normalizeOrigin(origin);
+    if (
+      allowedOrigins.has(normalized) ||
+      /^https:\/\/cinepass(-[a-z0-9-]+)?\.vercel\.app$/i.test(normalized)
+    ) {
+      return callback(null, true);
+    }
+    return callback(null, false);
+  },
+  credentials: true,
+  methods: ["GET", "POST", "PUT", "DELETE", "PATCH", "OPTIONS"],
+  allowedHeaders: ["Content-Type", "Authorization", "X-Requested-With"],
+  optionsSuccessStatus: 204,
+};
+
+app.use(cors(corsOptions));
+app.options("*", cors(corsOptions));
 
 app.use(express.json({ limit: "10mb" }));
 app.use(express.urlencoded({ extended: true, limit: "10mb" }));
